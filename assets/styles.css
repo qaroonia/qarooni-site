@@ -114,6 +114,10 @@ h2 { font-family: var(--serif); font-weight: 400; font-size: clamp(30px, 3.6vw, 
 .card h3 { margin: 0; font-size: 19px; font-weight: 600; line-height: 1.35; }
 .card p { margin: 0; color: var(--muted); font-size: 16px; }
 .status { align-self: flex-start; margin-top: 6px; font-size: 13px; padding: 3px 10px; border-radius: 999px; border: 1px solid var(--line); color: var(--muted); }
+.card h3 a { text-decoration: none; }
+.card h3 a:hover { color: var(--brass); }
+.card .visit { align-self: flex-start; margin-top: auto; padding-top: 10px; font-size: 14px; color: var(--brass); text-decoration: none; border-bottom: 1px solid transparent; }
+.card .visit:hover { border-bottom-color: var(--brass); }
 .status.live { border-color: #9fc3a8; color: #2f6b41; background: #eef6ef; }
 @media (max-width: 860px) { .grid, .grid.two { grid-template-columns: 1fr; } }
 
